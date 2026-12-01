@@ -1,0 +1,2 @@
+ip,failed_attempts,max_in_window,users_targeted,first_seen,last_seen,success_after_failures
+203.0.113.45,18,18,"admin, oracle, root, test, ubuntu",2026-11-20 10:00:08,2026-11-20 10:01:41,YES - INVESTIGATE

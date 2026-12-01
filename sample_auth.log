@@ -1,0 +1,48 @@
+Nov 20 09:11:00 server1 sshd[7867]: Accepted password for carol from 198.51.100.12 port 49489 ssh2
+Nov 20 09:15:00 server1 sshd[8301]: Accepted password for carol from 198.51.100.14 port 58938 ssh2
+Nov 20 09:17:00 server1 sshd[2064]: Accepted password for alice from 198.51.100.14 port 55535 ssh2
+Nov 20 09:20:00 server1 sshd[9111]: Accepted password for carol from 198.51.100.14 port 57209 ssh2
+Nov 20 09:30:00 server1 sshd[6604]: Accepted password for carol from 198.51.100.16 port 45405 ssh2
+Nov 20 09:30:00 server1 sshd[5056]: Failed password for bob from 198.51.100.12 port 51234 ssh2
+Nov 20 09:36:00 server1 sshd[6054]: Accepted password for carol from 198.51.100.11 port 58707 ssh2
+Nov 20 09:38:00 server1 sshd[2271]: Accepted password for bob from 198.51.100.16 port 41284 ssh2
+Nov 20 09:57:00 server1 sshd[2013]: Accepted password for carol from 198.51.100.20 port 59103 ssh2
+Nov 20 10:00:08 server1 sshd[2320]: Failed password for invalid user oracle from 203.0.113.45 port 56269 ssh2
+Nov 20 10:00:12 server1 sshd[5552]: Failed password for invalid user oracle from 203.0.113.45 port 53161 ssh2
+Nov 20 10:00:16 server1 sshd[5561]: Failed password for invalid user oracle from 203.0.113.45 port 58029 ssh2
+Nov 20 10:00:24 server1 sshd[4780]: Failed password for invalid user test from 203.0.113.45 port 52466 ssh2
+Nov 20 10:00:28 server1 sshd[3478]: Failed password for invalid user admin from 203.0.113.45 port 45774 ssh2
+Nov 20 10:00:33 server1 sshd[8945]: Failed password for root from 203.0.113.45 port 40395 ssh2
+Nov 20 10:00:37 server1 sshd[1067]: Failed password for invalid user test from 203.0.113.45 port 49238 ssh2
+Nov 20 10:00:41 server1 sshd[7049]: Failed password for invalid user oracle from 203.0.113.45 port 57517 ssh2
+Nov 20 10:00:48 server1 sshd[1884]: Failed password for root from 203.0.113.45 port 56891 ssh2
+Nov 20 10:00:57 server1 sshd[7521]: Failed password for invalid user ubuntu from 203.0.113.45 port 52857 ssh2
+Nov 20 10:01:05 server1 sshd[8889]: Failed password for invalid user oracle from 203.0.113.45 port 43392 ssh2
+Nov 20 10:01:13 server1 sshd[2103]: Failed password for invalid user admin from 203.0.113.45 port 46245 ssh2
+Nov 20 10:01:18 server1 sshd[2801]: Failed password for invalid user oracle from 203.0.113.45 port 45318 ssh2
+Nov 20 10:01:25 server1 sshd[2677]: Failed password for invalid user ubuntu from 203.0.113.45 port 41722 ssh2
+Nov 20 10:01:27 server1 sshd[9791]: Failed password for invalid user ubuntu from 203.0.113.45 port 44956 ssh2
+Nov 20 10:01:30 server1 sshd[2152]: Failed password for invalid user test from 203.0.113.45 port 40835 ssh2
+Nov 20 10:01:35 server1 sshd[3433]: Failed password for invalid user ubuntu from 203.0.113.45 port 52328 ssh2
+Nov 20 10:01:41 server1 sshd[6966]: Failed password for invalid user test from 203.0.113.45 port 59735 ssh2
+Nov 20 10:01:46 server1 sshd[8768]: Accepted password for root from 203.0.113.45 port 52111 ssh2
+Nov 20 10:12:00 server1 sshd[1369]: Accepted password for carol from 198.51.100.16 port 51370 ssh2
+Nov 20 10:22:00 server1 sshd[2186]: Accepted password for alice from 198.51.100.16 port 41582 ssh2
+Nov 20 10:32:00 server1 sshd[4999]: Accepted password for bob from 198.51.100.13 port 45890 ssh2
+Nov 20 10:35:00 server1 sshd[1976]: Accepted password for alice from 198.51.100.18 port 42057 ssh2
+Nov 20 10:51:00 server1 sshd[2486]: Accepted password for bob from 198.51.100.11 port 47886 ssh2
+Nov 20 11:00:00 server1 sshd[2889]: Failed password for invalid user guest from 203.0.113.99 port 44025 ssh2
+Nov 20 11:06:00 server1 sshd[3119]: Accepted password for alice from 198.51.100.13 port 49418 ssh2
+Nov 20 11:20:00 server1 sshd[8634]: Failed password for invalid user guest from 203.0.113.99 port 55993 ssh2
+Nov 20 11:21:00 server1 sshd[3028]: Accepted password for bob from 198.51.100.10 port 58528 ssh2
+Nov 20 11:23:00 server1 sshd[4078]: Accepted password for carol from 198.51.100.12 port 43376 ssh2
+Nov 20 11:27:00 server1 sshd[4622]: Accepted password for carol from 198.51.100.16 port 41624 ssh2
+Nov 20 11:38:00 server1 sshd[8005]: Accepted password for alice from 198.51.100.17 port 57423 ssh2
+Nov 20 11:40:00 server1 sshd[8927]: Failed password for invalid user guest from 203.0.113.99 port 55741 ssh2
+Nov 20 11:57:00 server1 sshd[8474]: Accepted password for bob from 198.51.100.19 port 56275 ssh2
+Nov 20 12:15:00 server1 sshd[6572]: Accepted password for carol from 198.51.100.19 port 50280 ssh2
+Nov 20 12:18:00 server1 sshd[8424]: Accepted password for bob from 198.51.100.17 port 59187 ssh2
+Nov 20 12:30:00 server1 sshd[1950]: Accepted password for carol from 198.51.100.11 port 51982 ssh2
+Nov 20 12:44:00 server1 sshd[2199]: Accepted password for bob from 198.51.100.17 port 49435 ssh2
+Nov 20 12:52:00 server1 sshd[2408]: Accepted password for carol from 198.51.100.13 port 41228 ssh2
+Nov 20 13:00:00 server1 sshd[2918]: Accepted password for bob from 198.51.100.15 port 45506 ssh2
